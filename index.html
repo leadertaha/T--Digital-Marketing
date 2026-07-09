@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>T - Digital & Marketing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #f8f9fc;
+            color: #1a1a2e;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            color: #e94560;
+        }
+        .logo span {
+            color: #fff;
+            font-weight: 400;
+        }
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #e94560;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            padding: 80px 0 70px;
+            text-align: center;
+            border-bottom: 4px solid #e94560;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+        .hero h1 span {
+            color: #e94560;
+        }
+        .hero .sub {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #f0c27f;
+        }
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 15px auto;
+            color: #ccc;
+        }
+        .hero .btn {
+            display: inline-block;
+            background: #e94560;
+            color: #fff;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .hero .btn:hover {
+            background: #c73652;
+            transform: scale(1.05);
+        }
+        .hero .services-badge {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 30px;
+        }
+        .hero .services-badge span {
+            background: rgba(255,255,255,0.08);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Section */
+        section {
+            padding: 60px 0;
+        }
+        .section-title {
+            font-size: 34px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .section-title span {
+            color: #e94560;
+        }
+        .section-desc {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 40px;
+            color: #555;
+            font-size: 17px;
+        }
+
+        /* About */
+        .about {
+            background: #fff;
+        }
+        .about .content {
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 18px;
+            color: #333;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+        .service-card {
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            transition: 0.3s;
+            border-bottom: 4px solid #e94560;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        .service-card .icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+        .service-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .service-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Contact */
+        .contact {
+            background: #fff;
+        }
+        .contact-info {
+            text-align: center;
+            font-size: 20px;
+        }
+        .contact-info p {
+            margin: 10px 0;
+        }
+        .contact-info a {
+            color: #1a1a2e;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .contact-info a:hover {
+            color: #e94560;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .whatsapp-btn:hover {
+            background: #1da851;
+            transform: scale(1.03);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: #aaa;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 15px;
+            border-top: 3px solid #e94560;
+        }
+        footer strong {
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 32px; }
+            .hero .sub { font-size: 18px; }
+            header .container { flex-direction: column; gap: 12px; }
+            nav a { margin: 0 8px; font-size: 14px; }
+            .section-title { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="logo">T <span>- Digital & Marketing</span></div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#about">من نحن</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#contact">تواصل</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <h1>🚀 <span>نحو نجاح</span> أعمالك رقميًا</h1>
+        <p class="sub">نساعد الشركات والأفراد على النمو من خلال:</p>
+        <div class="services-badge">
+            <span>📱 إدارة حسابات التواصل الاجتماعي</span>
+            <span>💰 الإعلانات الممولة</span>
+            <span>🔍 تحسين محركات البحث (SEO)</span>
+            <span>🎨 تصميم الجرافيك</span>
+            <span>✍️ صناعة المحتوى</span>
+            <span>📊 استشارات التسويق الرقمي</span>
+        </div>
+        <a href="#" class="btn">اطلب استشارة مجانية</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">من <span>نحن</span></h2>
+        <div class="content">
+            <p>نحن <strong>T - Digital & Marketing</strong>، نقدم حلولًا احترافية في التسويق الرقمي لمساعدة الشركات على زيادة المبيعات وبناء حضور قوي على الإنترنت.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <div class="container">
+        <h2 class="section-title">خدمات<span>نا</span></h2>
+        <p class="section-desc">نقدم لك كل ما تحتاجه لتنمية أعمالك رقميًا</p>
+        <div class="services-grid">
+            <div class="service-card"><div class="icon">📱</div><h3>إدارة صفحات السوشيال ميديا</h3><p>نخطط وندير حساباتك باحترافية</p></div>
+            <div class="service-card"><div class="icon">💰</div><h3>الإعلانات الممولة</h3><p>حملات فيسبوك وإنستغرام بعوائد عالية</p></div>
+            <div class="service-card"><div class="icon">🔍</div><h3>تحسين SEO</h3><p>ظهور متقدم في محركات البحث</p></div>
+            <div class="service-card"><div class="icon">🎨</div><h3>تصميم الشعارات والهوية</h3><p>هوية بصرية تعبر عن علامتك</p></div>
+            <div class="service-card"><div class="icon">🖼️</div><h3>تصميم المنشورات الإعلانية</h3><p>تصاميم جذابة تزيد التفاعل</p></div>
+            <div class="service-card"><div class="icon">🌐</div><h3>إنشاء مواقع إلكترونية</h3><p>مواقع احترافية متوافقة مع الجوال</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">تواصل <span>معنا</span></h2>
+        <div class="contact-info">
+            <p>📞 <a href="tel:771091612">771091612</a></p>
+            <p>
+                <a href="https://wa.me/967771091612" target="_blank" class="whatsapp-btn">
+                    💬 واتساب: 771091612
+                </a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        &copy; 2026 <strong>T - Digital & Marketing</strong> — جميع الحقوق محفوظة
+    </div>
+</footer>
+
+</body>
+</html>
